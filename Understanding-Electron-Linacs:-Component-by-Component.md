@@ -200,6 +200,14 @@ Correctors generate weak transverse magnetic fields ($F = qvB$) to give the beam
 3. Apply a corrective magnetic kick.
 4. Verify the updated position on the BPM.
 
+A transverse magnetic field is simply a magnetic field perpendicular to that direction. The force is described by the Lorentz force:
+
+$$
+\vec{F} = q(\vec{v} \times \vec{B})
+$$
+
+> Let's imagine that the electron beam is travelling through a perfectly straight accelerator. Ideally, it should remain centred along the accelerator axis. In reality, the beam can deviate from this ideal trajectory because of small magnet misalignments, imperfections in magnetic fields or initial beam misalignment. Corrector magnets are used to bring the beam back towards the desired trajectory.
+
 ### 6.3 Dipole Magnet (Purple Rectangle)
 A dipole magnet bends the electron trajectory. Because the magnetic force is perpendicular to the velocity, it alters the particle's direction without changing its kinetic energy. This is governed by **magnetic rigidity**:
 
