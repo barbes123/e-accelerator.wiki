@@ -189,6 +189,10 @@ Depending on polarity, a single quadrupole **focuses** the beam in one transvers
 
 This focusing counteracts space-charge repulsion and trajectory divergence, preventing the beam from expanding into the vacuum chamber walls.
 
+> A quadrupole magnet focuses the electron beam in one transverse direction while defocusing it in the perpendicular direction. By alternating the magnet orientations, we can achieve net focusing in both horizontal and vertical planes. For example, an F-D-F arrangement focuses horizontally in Q1 and Q3 and vertically in Q2, while a D-F-D arrangement does the opposite. Both configurations can provide stable beam confinement, provided the magnetic field strengths and distances between magnets are properly adjusted.
+
+> The **transverse plane** is perpendicular to the electron beam's direction of travel. It consists of two directions: horizontal (X) and vertical (Y). Transverse focusing controls the beam size and spread in these two directions, while longitudinal dynamics concerns the beam's length and energy distribution.
+
 ### 6.2 Corrector Magnets (Small Yellow Rectangles)
 Correctors generate weak transverse magnetic fields ($F = qvB$) to give the beam small angular kicks for steering. In tandem with BPMs, operators use them in a feedback loop:
 1. Read beam position from a BPM.
