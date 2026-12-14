@@ -309,3 +309,10 @@ To move from hardware layout to quantitative beam dynamics, the next step is det
 
 ---
 *Source: Uploaded `Linac Schematic.pdf`, page 1. Component identifications follow the schematic's legend and layout.*
+
+## 11. To read
+
+If you want to understand the practical accelerator side, I particularly recommend:
+
+- <a href="https://arxiv.org/abs/2004.14001" target="_blank" rel="noopener noreferrer"><strong>CERN Accelerator School – Linear Imperfections</strong></a> — excellent explanation of magnet errors, alignment, and orbit correction.
+- <a href="https://indico.cern.ch/event/1585661/" target="_blank" rel="noopener noreferrer"><strong>CERN Accelerator School – Basics of Accelerator Physics and Technology</strong></a> — introductory lectures on accelerator magnets, beam optics, and RF systems.
